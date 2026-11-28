@@ -60,7 +60,7 @@ Case Development:
 (g1). ruby - A piece of software to assist in investigations.
 
 Encryption Tools:
-(h1). Stra1n - An encryption algorithm extension, built on-top of RSA.
+(h1). Stra1n - An obfuscation layer built on-top of RSA.
 ```
 
 ## Requirements
