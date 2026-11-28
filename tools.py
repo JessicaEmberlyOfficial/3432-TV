@@ -66,7 +66,7 @@ Social Engineering:
 (g1). ruby - A piece of software to assist in investigations.
 
 \33[93mEncryption Tools:
-(h1). Stra1n - Encryption algorithm.
+(h1). Stra1n - An encryption algorithm extension, built on-top of RSA.
 
 \33[91m(e). exit - This exits this script.
 
