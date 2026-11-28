@@ -66,7 +66,7 @@ Social Engineering:
 (g1). ruby - A piece of software to assist in investigations.
 
 \33[93mEncryption Tools:
-(h1). Stra1n - An encryption algorithm extension, built on-top of RSA.
+(h1). Stra1n - An obfuscation layer built on-top of RSA.
 
 \33[91m(e). exit - This exits this script.
 
@@ -257,7 +257,7 @@ if question == "g1":
 
 if question == "h1":
   os.system("clear")
-  print("Please customize the (*.ini) file for Stra1n in-order to allow for Stra1n to extend off of RSA.")
+  print("Please customize the (*.ini) file for Stra1n in-order to allow for Stra1n to obfuscate the RSA output.")
   time.sleep(5)
   os.system("clear")
   print("The file is in " + os.getcwd() + "/Stra1n/Stra1n.ini")
